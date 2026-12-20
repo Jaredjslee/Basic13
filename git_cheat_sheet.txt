@@ -1,0 +1,6 @@
+- git init                                 "creates repo"
+- git remote add origin {repo address}     "connects computer folder with github website repo
+- git status                               "shows us which files have changed since the last update"
+- git add .                                "adds updated files ready to be pushed"
+- git commit -m "message"                  "finalizes out package ready to be sent"
+- git push origin master                   "pushes to github website"
